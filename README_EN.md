@@ -17,7 +17,7 @@
 
 ## About the website
 
-**CaseyCZ Website** brings together the main apps and projects — HB Control, TubeTV, PiTV, Abaku, GameS Calendar, Scriptable Apps, iOS Hub and Stremio Addons. Selected project versions are shared with the [GitHub profile](https://github.com/CaseyCZ).
+**CaseyCZ Website** brings together the main apps and projects — HB Control, TubeTV, PiTV, Číselná aréna, GameS Calendar, Scriptable Apps, iOS Hub and Stremio Addons. Selected project versions are shared with the [GitHub profile](https://github.com/CaseyCZ).
 
 ## Projects
 
@@ -50,9 +50,9 @@
       <td width="38%" align="left" valign="middle"><a href="https://130.61.49.108/games/"><img src="https://img.shields.io/badge/Web-Open-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Open" /></a>&nbsp;<a href="https://github.com/CaseyCZ/GameS-Calendar-Website"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
     </tr>
     <tr>
-      <td width="21%" align="left" valign="middle"><strong>Abaku</strong></td>
+      <td width="21%" align="left" valign="middle"><strong>Číselná aréna</strong></td>
       <td width="41%" align="left" valign="middle">Math game with AI and online matches.</td>
-      <td width="38%" align="left" valign="middle"><a href="https://caseycz.github.io/Abaku/"><img src="https://img.shields.io/badge/Web-Play-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Play" /></a>&nbsp;<a href="https://github.com/CaseyCZ/Abaku"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
+      <td width="38%" align="left" valign="middle"><a href="https://caseycz.github.io/Ciselna-Arena/"><img src="https://img.shields.io/badge/Web-Play-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Play" /></a>&nbsp;<a href="https://github.com/CaseyCZ/Ciselna-Arena"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
     </tr>
     <tr>
       <td width="21%" align="left" valign="middle"><strong>iOS&nbsp;Hub</strong></td>

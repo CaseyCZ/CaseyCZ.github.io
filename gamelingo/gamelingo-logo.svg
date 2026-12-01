@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-labelledby="title">
+  <title id="title">GameLingo</title>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#0b162c"/><stop offset="1" stop-color="#0e0f35"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#00c2f9"/><stop offset="1" stop-color="#b149fe"/></linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="200" fill="url(#bg)"/>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <rect x="140" y="180" width="742" height="620" rx="180" fill="none" stroke="url(#accent)" stroke-width="38"/>
+    <path d="M274 783L229 906 394 788" fill="none" stroke="url(#accent)" stroke-width="38"/>
+    <rect x="265" y="405" width="490" height="245" rx="115" fill="none" stroke="#f8fafc" stroke-width="33"/>
+    <path d="M370 467V550M329 508H412" stroke="#38bdf8" stroke-width="33"/>
+    <circle cx="596.5" cy="487.5" r="29.5" fill="#9f59f6"/>
+    <circle cx="675.5" cy="545.5" r="29.5" fill="#9f59f6"/>
+  </g>
+</svg>

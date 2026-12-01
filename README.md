@@ -17,7 +17,7 @@
 
 ## O webu
 
-**CaseyCZ Website** je přehled hlavních aplikací a projektů — HB Control, GameLingo, TubeTV, PiTV, GameS Calendar, Scriptable Apps, iOS Hub a Stremio Addons. Aktuální verze vybraných aplikací sdílí s [GitHub profilem](https://github.com/CaseyCZ).
+**CaseyCZ Website** je přehled hlavních aplikací a projektů — HB Control, TubeTV, PiTV, GameS Calendar, Scriptable Apps, iOS Hub a Stremio Addons. Aktuální verze vybraných aplikací sdílí s [GitHub profilem](https://github.com/CaseyCZ).
 
 ## Projekty
 
@@ -29,11 +29,7 @@
       <td width="41%" align="left" valign="middle">Správa Homebridge pro iPhone a iPad: zařízení, pluginy, aktualizace, diagnostika a zálohy.</td>
       <td width="38%" align="left" valign="middle"><a href="https://130.61.49.108/hb-control/"><img src="https://img.shields.io/badge/Web-Otev%C5%99%C3%ADt-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Otevřít" /></a>&nbsp;<a href="https://130.61.49.108/hb-control/support.html">Podpora</a></td>
     </tr>
-    <tr>
-      <td width="21%" align="left" valign="middle"><strong>GameLingo</strong></td>
-      <td width="41%" align="left" valign="middle">Živý OCR překlad herního textu na telefonu nebo kompatibilní TV. Testovací verze.</td>
-      <td width="38%" align="left" valign="middle"><a href="https://github.com/CaseyCZ/GameLingo/releases">Testovací vydání</a>&nbsp;·&nbsp;<a href="https://github.com/CaseyCZ/GameLingo">GitHub</a></td>
-    </tr>
+    
     <tr>
       <td width="21%" align="left" valign="middle"><strong>TubeTV</strong></td>
       <td width="41%" align="left" valign="middle">YouTube pro Apple TV s TizenTube.</td>

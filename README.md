@@ -17,7 +17,7 @@
 
 ## O webu
 
-**CaseyCZ Website** je přehled hlavních aplikací a projektů — HB Control, TubeTV, PiTV, Číselná aréna, GameS Calendar, Scriptable Apps, iOS Hub a Stremio Addons. Aktuální verze vybraných aplikací sdílí s [GitHub profilem](https://github.com/CaseyCZ).
+**CaseyCZ Website** je přehled hlavních aplikací a projektů — HB Control, GameLingo, TubeTV, PiTV, GameS Calendar, Scriptable Apps, iOS Hub a Stremio Addons. Aktuální verze vybraných aplikací sdílí s [GitHub profilem](https://github.com/CaseyCZ).
 
 ## Projekty
 
@@ -26,8 +26,13 @@
   <tbody>
     <tr>
       <td width="21%" align="left" valign="middle"><strong>HB&nbsp;Control</strong></td>
-      <td width="41%" align="left" valign="middle">Správa Homebridge pro iPhone a iPad.</td>
-      <td width="38%" align="left" valign="middle"><a href="https://130.61.49.108/hb-control/"><img src="https://img.shields.io/badge/Web-Otev%C5%99%C3%ADt-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Otevřít" /></a>&nbsp;<a href="https://github.com/CaseyCZ/HB-Control"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
+      <td width="41%" align="left" valign="middle">Správa Homebridge pro iPhone a iPad: zařízení, pluginy, aktualizace, diagnostika a zálohy.</td>
+      <td width="38%" align="left" valign="middle"><a href="https://130.61.49.108/hb-control/"><img src="https://img.shields.io/badge/Web-Otev%C5%99%C3%ADt-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Otevřít" /></a>&nbsp;<a href="https://130.61.49.108/hb-control/support.html">Podpora</a></td>
+    </tr>
+    <tr>
+      <td width="21%" align="left" valign="middle"><strong>GameLingo</strong></td>
+      <td width="41%" align="left" valign="middle">Živý OCR překlad herního textu na telefonu nebo kompatibilní TV. Testovací verze.</td>
+      <td width="38%" align="left" valign="middle"><a href="https://github.com/CaseyCZ/GameLingo/releases">Testovací vydání</a>&nbsp;·&nbsp;<a href="https://github.com/CaseyCZ/GameLingo">GitHub</a></td>
     </tr>
     <tr>
       <td width="21%" align="left" valign="middle"><strong>TubeTV</strong></td>
@@ -39,21 +44,13 @@
       <td width="41%" align="left" valign="middle">TV systém pro Raspberry Pi s Waydroidem.</td>
       <td width="38%" align="left" valign="middle"><a href="https://github.com/CaseyCZ/PiTV"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
     </tr>
-    <tr>
-      <td width="21%" align="left" valign="middle"><strong>CorePilot</strong></td>
-      <td width="41%" align="left" valign="middle">Instalátor Windows, Linux a macOS.</td>
-      <td width="38%" align="left" valign="middle"><a href="https://github.com/CaseyCZ/CorePilot"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
-    </tr>
+    
     <tr>
       <td width="21%" align="left" valign="middle"><strong>GameS&nbsp;Calendar</strong></td>
       <td width="41%" align="left" valign="middle">Herní kalendář s IGDB.</td>
       <td width="38%" align="left" valign="middle"><a href="https://130.61.49.108/games/"><img src="https://img.shields.io/badge/Web-Otev%C5%99%C3%ADt-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Otevřít" /></a>&nbsp;<a href="https://github.com/CaseyCZ/GameS-Calendar-Website"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
     </tr>
-    <tr>
-      <td width="21%" align="left" valign="middle"><strong>Číselná aréna</strong></td>
-      <td width="41%" align="left" valign="middle">Číselná hra s AI a online režimem.</td>
-      <td width="38%" align="left" valign="middle"><a href="https://caseycz.github.io/Ciselna-Arena/"><img src="https://img.shields.io/badge/Web-Hr%C3%A1t-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Hrát" /></a>&nbsp;<a href="https://github.com/CaseyCZ/Ciselna-Arena"><img src="https://img.shields.io/badge/GitHub-Repo-172033?style=flat-square&labelColor=111827&logo=github&logoColor=white" alt="GitHub Repo" /></a></td>
-    </tr>
+    
     <tr>
       <td width="21%" align="left" valign="middle"><strong>iOS&nbsp;Hub</strong></td>
       <td width="41%" align="left" valign="middle">AltStore, Feather, FlareStore a zkratky.</td>

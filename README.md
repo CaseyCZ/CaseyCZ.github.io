@@ -17,18 +17,13 @@
 
 ## O webu
 
-**CaseyCZ Website** je přehled hlavních aplikací a projektů — HB Control, TubeTV, PiTV, GameS Calendar, Scriptable Apps, iOS Hub a Stremio Addons. Aktuální verze vybraných aplikací sdílí s [GitHub profilem](https://github.com/CaseyCZ).
+**CaseyCZ Website** je přehled hlavních aplikací a projektů — TubeTV, PiTV, GameS Calendar, Scriptable Apps, iOS Hub a Stremio Addons. Aktuální verze vybraných aplikací sdílí s [GitHub profilem](https://github.com/CaseyCZ).
 
 ## Projekty
 
 <table width="100%">
   <thead><tr><th width="21%" align="left">Projekt</th><th width="41%" align="left">Info</th><th width="38%" align="left">Odkazy</th></tr></thead>
   <tbody>
-    <tr>
-      <td width="21%" align="left" valign="middle"><strong>HB&nbsp;Control</strong></td>
-      <td width="41%" align="left" valign="middle">Správa Homebridge pro iPhone a iPad: zařízení, pluginy, aktualizace, diagnostika a zálohy.</td>
-      <td width="38%" align="left" valign="middle"><a href="https://130.61.49.108/hb-control/"><img src="https://img.shields.io/badge/Web-Otev%C5%99%C3%ADt-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Otevřít" /></a>&nbsp;<a href="https://130.61.49.108/hb-control/support.html">Podpora</a></td>
-    </tr>
     
     <tr>
       <td width="21%" align="left" valign="middle"><strong>TubeTV</strong></td>

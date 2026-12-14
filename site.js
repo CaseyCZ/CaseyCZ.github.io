@@ -20,11 +20,6 @@
         const value = versions?.[key];
         if (value == null) return;
 
-        if (key === 'hb_control' && typeof value === 'object') {
-          node.textContent = value.display || [value.version, value.build ? `build ${value.build}` : ''].filter(Boolean).join(' · ');
-          return;
-        }
-
         const text = String(value);
         node.textContent = text.startsWith('v') ? text : `v${text}`;
       });

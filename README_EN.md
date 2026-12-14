@@ -17,18 +17,13 @@
 
 ## About the website
 
-**CaseyCZ Website** brings together the main apps and projects — HB Control, TubeTV, PiTV, GameS Calendar, Scriptable Apps, iOS Hub and Stremio Addons. Selected project versions are shared with the [GitHub profile](https://github.com/CaseyCZ).
+**CaseyCZ Website** brings together the main apps and projects — TubeTV, PiTV, GameS Calendar, Scriptable Apps, iOS Hub and Stremio Addons. Selected project versions are shared with the [GitHub profile](https://github.com/CaseyCZ).
 
 ## Projects
 
 <table width="100%">
   <thead><tr><th width="21%" align="left">Project</th><th width="41%" align="left">Info</th><th width="38%" align="left">Links</th></tr></thead>
   <tbody>
-    <tr>
-      <td width="21%" align="left" valign="middle"><strong>HB&nbsp;Control</strong></td>
-      <td width="41%" align="left" valign="middle">Homebridge management for iPhone and iPad: accessories, plugins, updates, diagnostics and backups.</td>
-      <td width="38%" align="left" valign="middle"><a href="https://130.61.49.108/hb-control/"><img src="https://img.shields.io/badge/Web-Open-38BDF8?style=flat-square&labelColor=0284C7&logo=googlechrome&logoColor=white" alt="Web Open" /></a>&nbsp;<a href="https://130.61.49.108/hb-control/support.html">Support</a></td>
-    </tr>
     
     <tr>
       <td width="21%" align="left" valign="middle"><strong>TubeTV</strong></td>

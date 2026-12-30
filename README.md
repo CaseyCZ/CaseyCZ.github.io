@@ -90,3 +90,8 @@
   <a href="https://www.buymeacoffee.com/caseycz"><img src="https://caseycz.github.io/support-qr.svg" width="150" alt="QR kód Buy Me a Coffee CaseyCZ" /></a><br>
   <sub>Naskenuj QR kód nebo klikni na tlačítko.</sub>
 </p>
+## 30. 12. 2026 – Společné dokumentové stránky CaseyCZ
+
+Připraveny samostatné webové stránky: `privacy.html`, `terms.html`, `support.html`, `cookies.html`, `licence.html`. Společný kontakt `support@caseycz.eu` pro podporu, soukromí a reklamace. Texty jsou pracovní podklady, nikoli účinné schválené podmínky. Před vydáním doplnit potvrzenou kontaktní adresu, právní postavení a IČO, pokud bude přiděleno/potřebné, ověřit konkrétní datové toky, příjemce, uchování, licence a případně skutečný výmaz účtu a store deklarace. Neaktivovat reklamy ani platby. Bez testů, buildů a nasazení. Vychází z Agency Roster privacy-engineering-v2 a design-system-builder-v2; další právní revize: https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/ ; https://developer.apple.com/support/offering-account-deletion-in-your-app/ ; https://support.google.com/googleplay/android-developer/answer/13327111 .
+
+Připraveno ve vývojové větvi `test/legal-pages`, bez změny Masteru. Odkazy v hlavních stránkách index, about, hry. Starší samostatné projekty nejsou součástí této změny.
